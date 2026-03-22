@@ -1,0 +1,13 @@
+$ python client.py
+Action (balance / deposit / withdraw): balance
+Balance: 0
+
+$ python client.py
+Action (balance / deposit / withdraw): deposit
+Amount: 5000
+Balance: 5000
+
+$ python client.py
+Action (balance / deposit / withdraw): withdraw
+Amount: 4500
+Error: insufficient funds

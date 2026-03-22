@@ -1,0 +1,16 @@
+$ python server.py
+server is listening
+new client accepted ('127.0.0.1', 55147)
+received hello, friend!
+received how is it going?
+received exit
+client left, waiting for next
+
+$ python client.py
+message (exit to quit): hello, friend!
+echo hello, friend!
+message (exit to quit): how is it going?
+echo how is it going?
+message (exit to quit): exit
+
+

@@ -1,0 +1,5 @@
+$ python client.py
+echo {'name': 'alice', 'n': 42}
+
+$ python client.py
+echo hello udp

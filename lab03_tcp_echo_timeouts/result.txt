@@ -1,0 +1,25 @@
+$ python server.py
+server is listening on 9090
+new client ('127.0.0.1', 53365)
+received hi!
+client left
+new client ('127.0.0.1', 53366)
+received hey
+client left
+no client, listening again
+new client ('127.0.0.1', 53373)
+received exit
+client left
+
+$ python client.py
+message (exit to quit): hi!
+echo hi!
+
+sunmo@G5_KF MINGW64 ~/socket/lab03_tcp_echo_timeouts
+$ python client.py
+message (exit to quit): hey
+echo hey
+
+sunmo@G5_KF MINGW64 ~/socket/lab03_tcp_echo_timeouts
+$ python client.py
+message (exit to quit): exit
